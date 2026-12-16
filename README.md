@@ -2,7 +2,7 @@
 
 我 star 过的仓库逐个收录：链接、星数、语言和我的备注。每天更新一个，按收藏时间从早到晚补齐；之后有新收藏也按每天一个的频率追加。
 
-已收录 7 / 39（2026-12-15 更新）
+已收录 8 / 39（2026-12-16 更新）
 
 ---
 
@@ -73,3 +73,13 @@
 - 简介：该项目已永久停止维护，所有历史代码已彻底删除。This project is permanently discontinued and all source code has been deleted.
 - 我的备注：（暂无个人备注）
 - 收录日期：2026-12-15
+
+---
+
+## 8. D4Vinci/Scrapling
+
+- 链接：https://github.com/D4Vinci/Scrapling
+- 星数：109556（2026-12-16 查）｜语言：Python
+- 简介：🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev
+- 我的备注：（暂无个人备注）
+- 收录日期：2026-12-16

@@ -2,7 +2,7 @@
 
 我 star 过的仓库逐个收录：链接、星数、语言和我的备注。每天更新一个，按收藏时间从早到晚补齐；之后有新收藏也按每天一个的频率追加。
 
-已收录 8 / 39（2026-12-16 更新）
+已收录 9 / 40（2026-12-17 更新）
 
 ---
 
@@ -83,3 +83,13 @@
 - 简介：🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev
 - 我的备注：（暂无个人备注）
 - 收录日期：2026-12-16
+
+---
+
+## 9. TauricResearch/TradingAgents
+
+- 链接：https://github.com/TauricResearch/TradingAgents
+- 星数：126513（2026-12-17 查）｜语言：TypeScript
+- 简介：TradingAgents: Towards Agentic Finance Research
+- 我的备注：（暂无个人备注）
+- 收录日期：2026-12-17

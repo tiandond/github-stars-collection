@@ -2,7 +2,7 @@
 
 我 star 过的仓库逐个收录：链接、星数、语言和我的备注。每天更新一个，按收藏时间从早到晚补齐；之后有新收藏也按每天一个的频率追加。
 
-已收录 9 / 40（2026-12-17 更新）
+已收录 10 / 41（2026-12-18 更新）
 
 ---
 
@@ -93,3 +93,13 @@
 - 简介：TradingAgents: Towards Agentic Finance Research
 - 我的备注：（暂无个人备注）
 - 收录日期：2026-12-17
+
+---
+
+## 10. public-apis/public-apis
+
+- 链接：https://github.com/public-apis/public-apis
+- 星数：505318（2026-12-18 查）｜语言：Python
+- 简介：A collective list of free APIs
+- 我的备注：（暂无个人备注）
+- 收录日期：2026-12-18

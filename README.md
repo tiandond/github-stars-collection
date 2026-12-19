@@ -2,7 +2,7 @@
 
 我 star 过的仓库逐个收录：链接、星数、语言和我的备注。每天更新一个，按收藏时间从早到晚补齐；之后有新收藏也按每天一个的频率追加。
 
-已收录 10 / 41（2026-12-18 更新）
+已收录 11 / 43（2026-12-19 更新）
 
 ---
 
@@ -103,3 +103,13 @@
 - 简介：A collective list of free APIs
 - 我的备注：（暂无个人备注）
 - 收录日期：2026-12-18
+
+---
+
+## 11. kingcharleslzy-ai/dsh-purge
+
+- 链接：https://github.com/kingcharleslzy-ai/dsh-purge
+- 星数：20104（2026-12-19 查）｜语言：JavaScript
+- 简介：dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。
+- 我的备注：（暂无个人备注）
+- 收录日期：2026-12-19

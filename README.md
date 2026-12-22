@@ -2,7 +2,7 @@
 
 我 star 过的仓库逐个收录：链接、星数、语言和我的备注。每天更新一个，按收藏时间从早到晚补齐；之后有新收藏也按每天一个的频率追加。
 
-已收录 13 / 43（2026-12-21 更新）
+已收录 14 / 43（2026-12-22 更新）
 
 ---
 
@@ -133,3 +133,13 @@
 - 简介：一分钟搭建影视站，支持Docker等部署方式
 - 我的备注：自建影视聚合站：聚合搜索 + 在线播放 + IPTV 直播，Docker/Node 部署；候选试装（本机无 Docker，走官方 Node 预构建包）。
 - 收录日期：2026-12-21
+
+---
+
+## 14. anthropics/skills
+
+- 链接：https://github.com/anthropics/skills
+- 星数：210607（2026-12-22 查）｜语言：Python
+- 简介：Public repository for Agent Skills
+- 我的备注：Anthropic 官方技能库（19 个技能）；其中 5 个已审查并装入 custom-skills：frontend-design、skill-creator、webapp-testing、mcp-builder、doc-coauthoring。⚠️ skill-creator 的自动评测脚本依赖 claude CLI，本机跑不了；webapp-testing 待首次使用时装 Playwright。
+- 收录日期：2026-12-22

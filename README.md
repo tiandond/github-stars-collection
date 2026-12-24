@@ -2,7 +2,7 @@
 
 我 star 过的仓库逐个收录：链接、星数、语言和我的备注。每天更新一个，按收藏时间从早到晚补齐；之后有新收藏也按每天一个的频率追加。
 
-已收录 15 / 43（2026-12-23 更新）
+已收录 16 / 43（2026-12-24 更新）
 
 ---
 
@@ -153,3 +153,13 @@
 - 简介：300 条 Muse 技能：每条一句话痛点 + 三步做法，点开就能用
 - 我的备注：社区写的 Muse 中文玩法清单：单个 README、300 条「一句痛点+三步做法」，无代码、无 SKILL.md，不可安装，当点子库用；翻到哪条点哪条由 Muse 执行。
 - 收录日期：2026-12-23
+
+---
+
+## 16. jakubkrehel/skills
+
+- 链接：https://github.com/jakubkrehel/skills
+- 星数：14558（2026-12-24 查）｜语言：Markdown
+- 简介：A collection of agent skills that help you build great interfaces.
+- 我的备注：better-ui 技能来源，已装入 custom-skills 并在用（两个 Space 按它重排过版）；同仓的 better-motion 未装。
+- 收录日期：2026-12-24

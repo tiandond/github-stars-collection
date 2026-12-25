@@ -2,7 +2,7 @@
 
 我 star 过的仓库逐个收录：链接、星数、语言和我的备注。每天更新一个，按收藏时间从早到晚补齐；之后有新收藏也按每天一个的频率追加。
 
-已收录 16 / 43（2026-12-24 更新）
+已收录 17 / 43（2026-12-25 更新）
 
 ---
 
@@ -163,3 +163,13 @@
 - 简介：A collection of agent skills that help you build great interfaces.
 - 我的备注：better-ui 技能来源，已装入 custom-skills 并在用（两个 Space 按它重排过版）；同仓的 better-motion 未装。
 - 收录日期：2026-12-24
+
+---
+
+## 17. mvanhorn/last30days-skill
+
+- 链接：https://github.com/mvanhorn/last30days-skill
+- 星数：87385（2026-12-25 查）｜语言：Python
+- 简介：The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
+- 我的备注：last30days 技能来源，已审查安装在用；三条敏感通道（浏览器 cookie、hook 安装器、HTML 发布）未启用。
+- 收录日期：2026-12-25

@@ -2,7 +2,7 @@
 
 我 star 过的仓库逐个收录：链接、星数、语言和我的备注。每天更新一个，按收藏时间从早到晚补齐；之后有新收藏也按每天一个的频率追加。
 
-已收录 17 / 43（2026-12-25 更新）
+已收录 18 / 43（2026-12-26 更新）
 
 ---
 
@@ -173,3 +173,13 @@
 - 简介：The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
 - 我的备注：last30days 技能来源，已审查安装在用；三条敏感通道（浏览器 cookie、hook 安装器、HTML 发布）未启用。
 - 收录日期：2026-12-25
+
+---
+
+## 18. xpzouying/xiaohongshu-mcp
+
+- 链接：https://github.com/xpzouying/xiaohongshu-mcp
+- 星数：17945（2026-12-26 查）｜语言：Go
+- 简介：MCP for xiaohongshu.com
+- 我的备注：小红书监控服务端，本地部署在用。
+- 收录日期：2026-12-26

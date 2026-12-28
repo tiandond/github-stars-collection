@@ -2,7 +2,7 @@
 
 我 star 过的仓库逐个收录：链接、星数、语言和我的备注。每天更新一个，按收藏时间从早到晚补齐；之后有新收藏也按每天一个的频率追加。
 
-已收录 19 / 43（2026-12-27 更新）
+已收录 20 / 46（2026-12-28 更新）
 
 ---
 
@@ -193,3 +193,13 @@
 - 简介：🚀 自托管的抖音、TikTok 数据采集与无水印视频下载 API，支持 AI agent 通过 MCP 调用与离线语音转文字，Docker 一键部署。| Self-hosted TikTok & Douyin scraper and no-watermark video downloader — async REST API, MCP server for AI agents, CLI and web console, plus offline speech-to-text for downloaded videos. Self-healing identity pool, PostgreSQL archive, one docker compose up.
 - 我的备注：抖音签名组件，监控与持仓汇总在用。
 - 收录日期：2026-12-27
+
+---
+
+## 20. microsoft/qlib
+
+- 链接：https://github.com/microsoft/qlib
+- 星数：51616（2026-12-28 查）｜语言：Python
+- 简介：Qlib is an AI-oriented Quant investment platform that aims to use AI tech to empower Quant Research, from exploring ideas to implementing productions. Qlib supports diverse ML modeling paradigms, including supervised learning, market dynamics modeling, and RL, and is now equipped with RD-Agent to automate R&D process.
+- 我的备注：pyqlib 0.9.7 已装，跑过演示回测。
+- 收录日期：2026-12-28

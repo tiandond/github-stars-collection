@@ -2,7 +2,7 @@
 
 我 star 过的仓库逐个收录：链接、星数、语言和我的备注。每天更新一个，按收藏时间从早到晚补齐；之后有新收藏也按每天一个的频率追加。
 
-已收录 20 / 46（2026-12-28 更新）
+已收录 21 / 46（2026-12-29 更新）
 
 ---
 
@@ -203,3 +203,13 @@
 - 简介：Qlib is an AI-oriented Quant investment platform that aims to use AI tech to empower Quant Research, from exploring ideas to implementing productions. Qlib supports diverse ML modeling paradigms, including supervised learning, market dynamics modeling, and RL, and is now equipped with RD-Agent to automate R&D process.
 - 我的备注：pyqlib 0.9.7 已装，跑过演示回测。
 - 收录日期：2026-12-28
+
+---
+
+## 21. Vespa314/chan.py
+
+- 链接：https://github.com/Vespa314/chan.py
+- 星数：2500（2026-12-29 查）｜语言：Python
+- 简介：开放式的缠论python实现框架，支持形态学/动力学买卖点分析计算，多级别K线联立，区间套策略，可视化绘图，多种数据接入，策略开发，交易系统对接；
+- 我的备注：缠论引擎，交易分析 Space 策略包在用。
+- 收录日期：2026-12-29

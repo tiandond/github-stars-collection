@@ -2,7 +2,7 @@
 
 我 star 过的仓库逐个收录：链接、星数、语言和我的备注。每天更新一个，按收藏时间从早到晚补齐；之后有新收藏也按每天一个的频率追加。
 
-已收录 22 / 47（2026-12-30 更新）
+已收录 23 / 48（2026-12-31 更新）
 
 ---
 
@@ -223,3 +223,13 @@
 - 简介：Keep your coding agent up to date with the latest web best practices
 - 我的备注：MWG 命令行已装，建网页前查规范用。
 - 收录日期：2026-12-30
+
+---
+
+## 23. modelscope/FunASR
+
+- 链接：https://github.com/modelscope/FunASR
+- 星数：21525（2026-12-31 查）｜语言：Python
+- 简介：Open-source speech recognition toolkit for training, inference, streaming ASR, VAD, punctuation, speaker diarization pipelines, and OpenAI-compatible/MCP serving.
+- 我的备注：中文转录主力（Paraformer-zh），抖音/X Space 转录在用。
+- 收录日期：2026-12-31

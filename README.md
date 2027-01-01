@@ -2,7 +2,7 @@
 
 我 star 过的仓库逐个收录：链接、星数、语言和我的备注。每天更新一个，按收藏时间从早到晚补齐；之后有新收藏也按每天一个的频率追加。
 
-已收录 23 / 48（2026-12-31 更新）
+已收录 24 / 48（2027-01-01 更新）
 
 ---
 
@@ -233,3 +233,13 @@
 - 简介：Open-source speech recognition toolkit for training, inference, streaming ASR, VAD, punctuation, speaker diarization pipelines, and OpenAI-compatible/MCP serving.
 - 我的备注：中文转录主力（Paraformer-zh），抖音/X Space 转录在用。
 - 收录日期：2026-12-31
+
+---
+
+## 24. zai-org/Open-AutoGLM
+
+- 链接：https://github.com/zai-org/Open-AutoGLM
+- 星数：26882（2027-01-01 查）｜语言：Python
+- 简介：An Open Phone Agent Model & Framework. Unlocking the AI Phone for Everyone
+- 我的备注：智谱官方开源的手机 Agent 框架，ADB 控制安卓手机看屏操作，大脑是 AutoGLM-Phone-9B（云端 API 或本地显卡二选一）。用户决定先收藏、搭建方案以后再说；接入路线是安卓备用机 + 用户电脑跑框架 + Tailscale 远程 ADB，iPhone 路线不推荐。
+- 收录日期：2027-01-01
